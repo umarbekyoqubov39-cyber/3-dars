@@ -1,0 +1,23 @@
+.email{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 487px;
+    gap: 20px;
+    margin-top: 100px;
+}
+
+input{
+   padding-top: 19px;
+   padding-bottom: 19px;
+   padding-left: 82px;
+   padding-right: 100px;
+}
+
+.sign-title{
+    color: #058AFF;
+}
+
+.opshi-btn{
+   margin-left: -99px;
+}
