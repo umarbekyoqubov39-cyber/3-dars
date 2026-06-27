@@ -1,0 +1,35 @@
+.foot{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.foot-img{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.foot-btn{
+    padding: 15px 30px;
+    background-color: white;
+    color: #3C61E1;
+    border-radius: 8px;
+}
+
+footer h4{
+    color: white;
+}
+
+footer{
+    background-color: #3C61E1;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+@media(max-width:800px){
+    .foot{
+        flex-direction: column-reverse;
+        justify-content: center;
+    }
+}
