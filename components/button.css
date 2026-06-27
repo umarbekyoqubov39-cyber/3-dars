@@ -1,0 +1,13 @@
+.opshi-btn{
+    padding: 15px 30px; 
+    background-color: #0082F4;
+    color: white;
+    border-radius: 8px;
+    transition: all 0.5s;
+}
+
+.bar-btn:hover{
+   cursor: pointer;
+    transform: scaleX(1.1);
+}
+

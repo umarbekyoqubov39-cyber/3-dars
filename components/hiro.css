@@ -1,0 +1,59 @@
+.btn-p{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border:  2px solid gray;
+    border-radius: 8px;
+}
+
+.hiro{
+    display: flex;
+    align-items: center;
+    gap: 121px;
+}
+
+.info-btn{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.hiro-info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-title{
+    font-size: 60px;
+    line-height: 130%;
+    span{
+        color: #0082F4;
+    }
+}
+
+.smart{
+    color: #0082F4;
+}
+
+@media(max-width:970px){
+   .info-title{
+   font-size: 40px;
+   line-height: 100%;
+} 
+.hiro-image{
+width: 400px;
+}
+}
+
+@media(max-width:800px){
+    .hiro{
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .hiro-image{
+        width: 320px;
+    }
+}
